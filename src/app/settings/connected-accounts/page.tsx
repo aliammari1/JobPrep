@@ -87,7 +87,7 @@ export default function ConnectedAccountsPage() {
 
   const confirmUnlinkAccount = async () => {
     if (!pendingUnlink) return;
-    const { providerId, accountId } = pendingUnlink;
+    const { accountId } = pendingUnlink;
     setPendingUnlink(null);
 
     setError(null);
@@ -95,7 +95,6 @@ export default function ConnectedAccountsPage() {
 
     try {
       await authClient.unlinkAccount({
-        providerId,
         accountId,
       });
       setSuccess("Account unlinked successfully");

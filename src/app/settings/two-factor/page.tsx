@@ -74,15 +74,14 @@ export default function TwoFactorPage() {
           setError(result.error.message || "Failed to enable 2FA");
           return;
         }
-        const totpURI = result.data?.totpURI;
-        const nextBackupCodes = result.data?.backupCodes;
-        if (totpURI) {
+        if (result.data?.method === "totp") {
+          const { totpURI, backupCodes } = result.data;
           const qr = await QRCode.toDataURL(totpURI);
           setQrCode(qr);
           const secretMatch = totpURI.match(/secret=([A-Z2-7]+)/);
           if (secretMatch) setSecret(secretMatch[1]);
+          setBackupCodes(backupCodes);
         }
-        if (nextBackupCodes) setBackupCodes(nextBackupCodes);
         setPasswordAction(null);
       } else if (passwordAction === "disable") {
         const result = await authClient.twoFactor.disable({ password });
