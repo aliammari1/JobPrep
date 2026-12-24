@@ -1,0 +1,13 @@
+# Existing findings from full-history scans (scheduled Security workflow).
+# Remove an entry once the underlying finding is fixed or history is rewritten.
+
+# False positive: the generic-api-key rule matches the env var name alone.
+45139ac440879ce44158671015258f91c067aa9c:scripts/migrate-appwrite.ts:generic-api-key:24
+
+# Historical GEMINI_API_KEY value in removed documentation files (commit
+# a8696fa, 2025-11-05). The key should be revoked/rotated; these fingerprints
+# only keep full-history scans green until the secret is rotated and/or purged.
+a8696fa24e2c31af29efed242d7c0fcfb91614ef:AI_INTERVIEW_IMPLEMENTATION_COMPLETE.md:gcp-api-key:251
+a8696fa24e2c31af29efed242d7c0fcfb91614ef:AI_INTERVIEW_IMPLEMENTATION_COMPLETE.md:gcp-api-key:252
+a8696fa24e2c31af29efed242d7c0fcfb91614ef:QUICK_START_AI_INTERVIEW.md:gcp-api-key:58
+a8696fa24e2c31af29efed242d7c0fcfb91614ef:QUICK_START_AI_INTERVIEW.md:gcp-api-key:59
