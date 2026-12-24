@@ -1,0 +1,19 @@
+src/lib/email.ts
+  s_4d7a94a93e2b35::t_870669a3235bca 8,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff493667fe7cdc57cbdc3deaefbc518db36707f9",
+  "prompts": {},
+  "sessions": {
+    "s_4d7a94a93e2b35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5a1f7db5ffel2Qin90ZVxP40O",
+        "model": "unknown"
+      },
+      "human_author": "Ali Ammari <ammari.ali.0001@gmail.com>"
+    }
+  }
+}
