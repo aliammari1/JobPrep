@@ -1,0 +1,19 @@
+package.json
+  s_4d7a94a93e2b35::t_54bc7c2aea81e9 173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1c34b78c0818f2dd7b7c2b5cf705ee151779934",
+  "prompts": {},
+  "sessions": {
+    "s_4d7a94a93e2b35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5a1f7db5ffel2Qin90ZVxP40O",
+        "model": "unknown"
+      },
+      "human_author": "Ali Ammari <ammari.ali.0001@gmail.com>"
+    }
+  }
+}
