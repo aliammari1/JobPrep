@@ -1,0 +1,23 @@
+package.json
+  s_4d7a94a93e2b35::t_eba2f130362928 51-52
+src/app/settings/connected-accounts/page.tsx
+  s_4d7a94a93e2b35::t_4d1af442b1b7d3 90
+src/app/settings/two-factor/page.tsx
+  s_4d7a94a93e2b35::t_c9824cdb97047e 77-78,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff7d30c8722b5be31af18fcb64e31f3d2a5c6dce",
+  "prompts": {},
+  "sessions": {
+    "s_4d7a94a93e2b35": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d5a1f7db5ffel2Qin90ZVxP40O",
+        "model": "unknown"
+      },
+      "human_author": "Ali Ammari <ammari.ali.0001@gmail.com>"
+    }
+  }
+}
