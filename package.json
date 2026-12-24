@@ -170,6 +170,6 @@
     "@simplewebauthn/server": "^13.3.2",
     "@babel/core": "^7.29.6",
     "fflate": "^0.8.3",
-    "@ai-sdk/provider-utils": "^5.0.59"
+    "@ai-sdk/provider-utils": "^5.0.99"
   }
 }
