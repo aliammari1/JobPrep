@@ -5,10 +5,11 @@
  * Supports verification, password reset, interview reminders, and more.
  */
 
+import type { Transporter } from "nodemailer";
 import nodemailer from "nodemailer";
 
 // Initialize Gmail transporter
-let emailTransporter: nodemailer.Transporter | null = null;
+let emailTransporter: Transporter | null = null;
 
 async function getGmailTransporter() {
   if (emailTransporter) return emailTransporter;
